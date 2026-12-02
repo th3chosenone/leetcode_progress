@@ -1,14 +1,11 @@
 class Solution {
 public:
     void merge(vector<int>& nums1, int m, vector<int>& nums2, int n) {
-        int x = 0;
-        for(int i = m;i < nums1.size();i++){
-            if(nums1[i]==0){
-                nums1[i]= nums2[x];
-                x++;
-            }
+        for(int i=m;i<m+n;i++){
+            int x=0;
+            nums1[i]=nums2[i-m];
+            
         }
-        sort(nums1.begin(), nums1.end());
-        
+        sort(nums1.begin(),nums1.end());
     }
 };
